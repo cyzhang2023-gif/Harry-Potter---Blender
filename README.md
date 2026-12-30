@@ -1,27 +1,44 @@
 # Blender 制作与验收
 
-从 [Skill 入口](.agents/skills/blender-production-90/SKILL.md) 开始。15 个阶段、90 个节点共用一套放行标准。仓库保存可核对的版本，本机全局 Skill 用于执行。修改仓库不会自动同步其他设备。
+**[Agent 从这里开始](AGENTS.md)**　·　[按任务查 90 个节点](.agents/skills/blender-production-90/references/index.md)　·　[按问题查技术与案例](.agents/skills/blender-production-90/references/library.md)
 
-## 按任务阅读
+制作顺序由 90 个节点统一决定。第一次接手先找当前版本最早未通过的节点。已有编号时直接读对应条款，只有遇到具体问题才展开其他资料。
 
-| 需要解决的问题 | 打开 |
+## 1　启动与放行
+
+| 想解决的问题 | 入口 |
 |---|---|
-| 新项目或接手旧工程 | [启动顺序与阶段索引](.agents/skills/blender-production-90/SKILL.md) |
-| 核查证据、退回、失效与恢复 | [验收规则与记录](.agents/skills/blender-production-90/references/review.md) |
-| 查具体方法或旧版 G 编号 | [知识库索引](.agents/skills/blender-production-90/references/library.md) |
-| 查技术或原始课程 | [8 个技术专题与 13 个课程条目](.agents/skills/blender-production-90/references/techniques.md) |
-| 研究构图、视差、动作与切点 | [6 个镜头案例](.agents/skills/blender-production-90/references/cases.md) |
-| 填写证据或交接 | [8 份模板](.agents/skills/blender-production-90/references/templates.md) |
+| Agent 先读什么，如何少读 | [仓库指令与行号速查](AGENTS.md) |
+| Skill 的范围与使用方法 | [blender-production-90](.agents/skills/blender-production-90/SKILL.md) |
+| 核对证据、退回、失效与重验 | [验收规则](.agents/skills/blender-production-90/references/review.md) |
 
-## 每次只读当前节点
+## 2　制作节点
 
-在仓库根目录运行下列只读命令。第一行取穿越检查，第二行仅在需要记录动作时使用。
+| 打基础 | 制作与运动 | 出片与验收 |
+|---|---|---|
+| [01–05 立项与制作标准](.agents/skills/blender-production-90/references/01.md) | [28–34 白模与空间搭建](.agents/skills/blender-production-90/references/06.md) | [66–70 灯光、摄影与视觉开发](.agents/skills/blender-production-90/references/11.md) |
+| [06–11 高清参考与对象研究](.agents/skills/blender-production-90/references/02.md) | [35–42 全片白模动画与运镜](.agents/skills/blender-production-90/references/07.md) | [71–75 场景装配与全片精模预演](.agents/skills/blender-production-90/references/12.md) |
+| [12–17 空间分析与工程设计](.agents/skills/blender-production-90/references/03.md) | [43–50 最难样板与精细建模](.agents/skills/blender-production-90/references/08.md) | [76–80 正式渲染前测试](.agents/skills/blender-production-90/references/13.md) |
+| [18–22 分镜与动态预演](.agents/skills/blender-production-90/references/04.md) | [51–57 拓扑、UV、贴图与材质](.agents/skills/blender-production-90/references/09.md) | [81–86 分段渲染与后期制作](.agents/skills/blender-production-90/references/14.md) |
+| [23–27 Blender 工程基础](.agents/skills/blender-production-90/references/05.md) | [58–65 绑定、正式动画与物理模拟](.agents/skills/blender-production-90/references/10.md) | [87–90 成片质量检查与交付归档](.agents/skills/blender-production-90/references/15.md) |
 
-```sh
-python3 -B .agents/skills/blender-production-90/scripts/read_node.py 40
-python3 -B .agents/skills/blender-production-90/scripts/read_node.py R05
-```
+## 3　需要时查
 
-从最早缺少有效通过证据的节点恢复。退回、待验证、改动后未复验均不能前进。42 通过才开始精模样板，48 通过才批量扩展，65 通过才锁最终灯光，80 通过才排正式帧，90 通过才宣告整片完成。
+| 类型 | 用法 |
+|---|---|
+| [K01–K08 技术与 T01–T13 课程](.agents/skills/blender-production-90/references/techniques.md) | 先查方法，仍需依据时追溯原始课程 |
+| [C01–C06 镜头案例](.agents/skills/blender-production-90/references/cases.md) | 研究遮挡、视差、空间揭示和节奏 |
+| [R01–R08 模板](.agents/skills/blender-production-90/references/templates.md) | 取一张表记录本轮证据或交接 |
+| [旧版 G 编号对照](.agents/skills/blender-production-90/references/library.md) | 旧版 30 项只能定位，不自动继承通过结论 |
 
-[检查程序](.agents/skills/blender-production-90/scripts/check_gate.py) 从标准输入读取当前验收记录，检查编号连续性、版本、状态、证据字段和未关闭项。它不检验画面真实性，也不会操作 Blender。案例与模板仅供参考。项目素材、验收记录和设备权限由具体任务另行确定。
+例如查穿越时，先看 [第 40 项所在阶段](.agents/skills/blender-production-90/references/07.md) 第 38–43 行。只在需要时加读 R05 动作记录、K04 运镜方法或 C03 边界案例。
+
+## 4　可选工具
+
+GitHub 连接器可直接按行查文件，不需要本地安装。经授权的工具环境可用 [查询脚本](.agents/skills/blender-production-90/scripts/read_node.py) 组合查询、搜关键词或定位首个缺口。[连续性检查](.agents/skills/blender-production-90/scripts/check_gate.py) 只检查验收记录，不能证明画面质量。
+
+## 5　原始归档
+
+[Blender 通用知识库 1.0 原始 ZIP](archive/Blender通用知识库.zip) 包含 5 份 Markdown 和 1 份图文 HTML。只在需要原始资料或图例时打开。现行流程以本仓库的 90 项为准，归档内旧流程不参与放行。
+
+文件大小 5,294,657 字节 · SHA-256 `0a743d25f25e353c3516c74e2cdad10a9dd66362b7635691f874eb8067cd10ea`
