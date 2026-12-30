@@ -1,0 +1,6 @@
+interface:
+  display_name: "Blender 制作与验收"
+  short_description: "按 15 阶段 90 节点逐项验收 Blender 建模、动画与成片"
+  default_prompt: "使用 $blender-production-90，核对现有证据，从第一个未通过节点开始，只打开当前阶段所需条款。"
+policy:
+  allow_implicit_invocation: true
