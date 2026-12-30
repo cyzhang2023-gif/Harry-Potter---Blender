@@ -21,3 +21,7 @@
 - K 技术 techniques.md　29–36 / 38–53 / 55–68 / 70–83 / 85–95 / 97–101 / 103–109 / 111–117
 - C 案例 cases.md　5–11 / 13–19 / 21–27 / 29–35 / 37–43 / 45–51
 - T 课程 techniques.md　13–25 每行一项。G 对照 library.md　78–107。
+
+## 标杆案例 · 仅按需
+
+建筑街区重建按问题直取 `.agents/skills/blender-production-90/references/edinburgh/`。01 定机位，02 坡度分区，03 建筑，04 雨痕与光，05 运镜，06 复验，07 修改历史。行号速查 [案例目录](.agents/skills/blender-production-90/references/edinburgh/README.md) 第 5–17 行。复现时在同页 58–73 行按当前节点取一行，剪辑 75–84，比对 86–98。案例不替代节点验收。

@@ -168,3 +168,7 @@
 | 88 | 最终成片技术 QC · 音画同步、解码 | 10–15 | K08 R07 R08 |
 | 89 | 最终艺术与观看体验 QC | 17–22 | K08 R07 R08 |
 | 90 | 工程复开、归档与交付 · 归档、复开、交付 | 24–29 | K08 R07 R08 |
+
+## 标杆案例选读
+
+[爱丁堡老城](edinburgh/README.md) · 取证与相机查 [E01](edinburgh/01.md)，空间查 [E02](edinburgh/02.md)，转角与开口查 [E03](edinburgh/03.md)，风化查 [E04](edinburgh/04.md)，运镜查 [E05](edinburgh/05.md)，复验查 [E06](edinburgh/06.md)，修正记录查 [E07](edinburgh/07.md)。只读相关段，旧试片号不对应本库节点号。

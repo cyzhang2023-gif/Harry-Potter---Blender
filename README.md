@@ -42,3 +42,9 @@ GitHub 连接器可直接按行查文件，不需要本地安装。经授权的�
 [Blender 通用知识库 1.0 原始 ZIP](archive/Blender通用知识库.zip) 包含 5 份 Markdown 和 1 份图文 HTML。只在需要原始资料或图例时打开。现行流程以本仓库的 90 项为准，归档内旧流程不参与放行。
 
 文件大小 5,294,657 字节 · SHA-256 `0a743d25f25e353c3516c74e2cdad10a9dd66362b7635691f874eb8067cd10ea`
+
+## 6　标杆案例
+
+[01　爱丁堡老城三维重建](.agents/skills/blender-production-90/references/edinburgh/README.md) · [16 步复现工作流](.agents/skills/blender-production-90/references/edinburgh/README.md#复现工作流) · [五点定机位](.agents/skills/blender-production-90/references/edinburgh/01.md) · [14 镜拆解](.agents/skills/blender-production-90/references/edinburgh/05.md) · [53 组试片复盘](.agents/skills/blender-production-90/references/edinburgh/07.md)
+
+从一张桥头照片，到一座可反向观察的街区。先选你要解决的问题，按行查相机、坡度、建筑、风化、运动或交付。
