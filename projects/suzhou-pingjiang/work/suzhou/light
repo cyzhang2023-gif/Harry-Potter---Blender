@@ -1,0 +1,2 @@
+export TMPDIR="$PWD" BLENDER_USER_CONFIG="$PWD/config" BLENDER_USER_SCRIPTS="$PWD/scripts" BLENDER_USER_DATAFILES="$PWD/data" XDG_CACHE_HOME="$PWD/cache" PYTHONDONTWRITEBYTECODE=1; B="${BLENDER_BIN:-blender}"; 
+exec "$B" -b --factory-startup versions/touch.blend --python-exit-code 1 -P light.py -- "$@" >cache/$1.log 2>&1

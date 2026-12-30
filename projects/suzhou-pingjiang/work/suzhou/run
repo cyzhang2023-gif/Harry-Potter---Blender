@@ -1,0 +1,4 @@
+export TMPDIR="$PWD" BLENDER_USER_CONFIG="$PWD/config" BLENDER_USER_SCRIPTS="$PWD/scripts" BLENDER_USER_DATAFILES="$PWD/data" XDG_CACHE_HOME="$PWD/cache" PYTHONDONTWRITEBYTECODE=1; B="${BLENDER_BIN:-blender}"; 
+cat main.py end.py > live.py
+"$B" -b --factory-startup --python-exit-code 1 -P live.py -- "$@" >cache/$1.log 2>&1
+grep -E '^(QC|Trace|.*Error:|Info:|.*real .*user|.*maximum resident)' cache/$1.log | tail -14
