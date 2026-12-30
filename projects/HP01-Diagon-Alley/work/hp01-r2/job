@@ -1,0 +1,3 @@
+export TMPDIR="$PWD/cache" XDG_CACHE_HOME="$PWD/cache" BLENDER_USER_CONFIG="$PWD/cache/config" BLENDER_USER_SCRIPTS="$PWD/cache/scripts" PYTHONDONTWRITEBYTECODE=1; B="$HOME/Applications/Blender 5.2.3.app/Contents/MacOS/Blender"; 
+"$B" -b --factory-startup --python-exit-code 1 -P assemble.py -- "$@" > "cache/$1.log" 2>&1
+tail -12 "cache/$1.log"

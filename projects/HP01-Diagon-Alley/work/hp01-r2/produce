@@ -1,0 +1,18 @@
+set -eu
+export TMPDIR="$PWD/cache" XDG_CACHE_HOME="$PWD/cache" BLENDER_USER_CONFIG="$PWD/cache/config" BLENDER_USER_SCRIPTS="$PWD/cache/scripts" PYTHONDONTWRITEBYTECODE=1
+B="$HOME/Applications/Blender 5.2.3.app/Contents/MacOS/Blender"
+log=audit/final$1.log
+"$B" -b --factory-startup --python-exit-code 1 versions/assembled.blend -P run.py -- final full"$1" > "$log" 2>&1 &
+pid=$!
+start=$(date +%s)
+while kill -0 "$pid" 2>/dev/null; do
+ rss=$(ps -o rss= -p "$pid" | tr -d ' ' || true)
+ used=$(( $(date +%s) - start ))
+ echo "$used ${rss:-0}" >> "audit/mem$1.txt"
+ if [ "${rss:-0}" -gt 8388608 ]; then kill -TERM "$pid";echo 'memory budget';exit 2;fi
+ sleep 3
+done
+wait "$pid"
+tail -6 "$log"
+python3 -BP levels.py final"$1"
+awk 'm<$2{m=$2}END{print "peakKiB",m,"time", $1}' "audit/mem$1.txt"
