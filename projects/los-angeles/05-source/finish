@@ -1,0 +1,5 @@
+export TMPDIR="$PWD" BLENDER_USER_CONFIG="$PWD/conf" BLENDER_USER_SCRIPTS="$PWD/scripts" BLENDER_USER_DATAFILES="$PWD/data" XDG_CACHE_HOME="$PWD/cache" PYTHONDONTWRITEBYTECODE=1; B="$HOME/Applications/Blender 5.2.3.app/Contents/MacOS/Blender"; 
+"$B" -b --factory-startup v/candidate.blend --python-exit-code 1 -P grade.py -- "$@" >test/$1.log 2>&1
+res=$?
+tail -9 test/$1.log
+exit $res

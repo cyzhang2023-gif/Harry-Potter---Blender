@@ -1,0 +1,582 @@
+{
+ "revision": "LA-P02",
+ "dirty": [],
+ "records": [
+  {
+   "id": 1,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "重验首版目标。F1原机位重建潘兴广场，优先自然树冠与叶片、相邻楼群在玻璃上的反射、蓝色掀背车、白衣行人步态，再查街角细节。只交静帧，不复刻个人身份。",
+   "evidence": [
+    "用户返工要求、p25.jpg、首版成片SHA复核"
+   ],
+   "blockers": [],
+   "title": "明确最终目标"
+  },
+  {
+   "id": 2,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "2400×1596 方像素，线性到sRGB SDR，RGB8 PNG，24/1的F1一张，无音轨。四个v2文件独立保存。",
+   "evidence": [
+    "LA-P01 文件及目标复查、用户确认"
+   ],
+   "blockers": [],
+   "title": "确定交付技术规格"
+  },
+  {
+   "id": 3,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "同机位6点仍限22px/轴，原像素看树冠能否消除硬球、窗内有无反射层次、轮拱轮胎接地、人物服装与姿态。对比四区误差与结构，禁止原图回贴。",
+   "evidence": [
+    "LA-P01 文件及目标复查、用户确认"
+   ],
+   "blockers": [],
+   "title": "确定视觉质量基准"
+  },
+  {
+   "id": 4,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "保留首版，授权v2子目录和四交付。CPU已能渲染同分辨率，实测首版3.46GiB。若资源超载需高性能GPU则停。使用内建材质。",
+   "evidence": [
+    "LA-P01 文件及目标复查、用户确认"
+   ],
+   "blockers": [],
+   "title": "制作资源与技术盘点"
+  },
+  {
+   "id": 5,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "植被面数和反射开销为风险，先分区试片。重测车身宽度和轮脚，检查玻璃遮挡、影调与采样，再作全尺寸重开测试。",
+   "evidence": [
+    "LA-P01 文件及目标复查、用户确认"
+   ],
+   "blockers": [],
+   "title": "建立风险清单"
+  },
+  {
+   "id": 6,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "核对2013原片6016×4000及校验值，重开原像素车、人、窗、叶；另用2014立面与广场照交叉看窗列与街阶。",
+   "evidence": [
+    "p25.jpg / v2 的 drive、walk、tower、frond；r37、r41；首版记录"
+   ],
+   "blockers": [],
+   "title": "建立高清参考库"
+  },
+  {
+   "id": 7,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "未混用其他年代行人和街景，沿用原横幅和未翻转取景。",
+   "evidence": [
+    "p25.jpg / v2 的 drive、walk、tower、frond；r37、r41；首版记录"
+   ],
+   "blockers": [],
+   "title": "核对版本一致性"
+  },
+  {
+   "id": 8,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "左棕榈掌状扇叶和叶柄残基，右棕榈长羽叶。玻璃波纹竖向，车蓝黑五孔轮毂，人物白背心长袜持手机。",
+   "evidence": [
+    "p25.jpg / v2 的 drive、walk、tower、frond；r37、r41；首版记录"
+   ],
+   "blockers": [],
+   "title": "拆解识别特征"
+  },
+  {
+   "id": 9,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "车约225px宽，偏航约−.41，以长3.8m车和1.66m行人复核30至34m深度。人物全高约100px，棕榈冠直径约185px。",
+   "evidence": [
+    "p25.jpg / v2 的 drive、walk、tower、frond；r37、r41；首版记录"
+   ],
+   "blockers": [],
+   "title": "建立尺度锚点"
+  },
+  {
+   "id": 10,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "原片判人物侧向及车轮，侧向实拍核近窗深度，门架平台以实拍为准。看不到的车背及楼后按体积建构。",
+   "evidence": [
+    "p25.jpg / v2 的 drive、walk、tower、frond；r37、r41；首版记录"
+   ],
+   "blockers": [],
+   "title": "建立多角度参考体系"
+  },
+  {
+   "id": 11,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "照片构图和表面高可信，楼深、车身背侧、具体反射环境为拟合，非实测。",
+   "evidence": [
+    "p25.jpg / v2 的 drive、walk、tower、frond；r37、r41；首版记录"
+   ],
+   "blockers": [],
+   "title": "确定参考可信度"
+  },
+  {
+   "id": 12,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "保留街道、广场与酒店通道；行人下肢分前后承重，车身拱起包络轮胎，植被按分枝与掌叶区分。",
+   "evidence": [
+    "首版plan.png / p25局部 / 返工任务单"
+   ],
+   "blockers": [],
+   "title": "空间类型判断"
+  },
+  {
+   "id": 13,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "路面Y<32.4，车Y30.65附近，行人Y33.52，阶梯Y37，植被Y38起，酒店Y180起，新增远楼侧边遮住多余天缝。",
+   "evidence": [
+    "首版plan.png / p25局部 / 返工任务单"
+   ],
+   "blockers": [],
+   "title": "绘制平面关系"
+  },
+  {
+   "id": 14,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "路面Z0、人行道.16、广场1.465，主车轮心.31、车顶1.43，白背心行人鞋底.16，顶约1.82。",
+   "evidence": [
+    "首版plan.png / p25局部 / 返工任务单"
+   ],
+   "blockers": [],
+   "title": "绘制立面及剖面关系"
+  },
+  {
+   "id": 15,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "优先收拢左树冠、塔楼负形，调车头透视与行人步幅。次级树枝、窗分格、手臂，再作叶片、车灯、鞋带。",
+   "evidence": [
+    "首版plan.png / p25局部 / 返工任务单"
+   ],
+   "blockers": [],
+   "title": "拆解主要体块"
+  },
+  {
+   "id": 16,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "原工程非破坏副本，放样车身、曲面衣褶、扇面分裂叶、分枝叶簇、程序化反射环境与玻璃微法线，原照片只供比对。",
+   "evidence": [
+    "首版plan.png / p25局部 / 返工任务单"
+   ],
+   "blockers": [],
+   "title": "确定建模技术路线"
+  },
+  {
+   "id": 17,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "按4000px焦长，主车约450px宽、行人约200px高，胎纹用轮廓和轮毂表达，叶片及窗框实建，远反射按窗分区。",
+   "evidence": [
+    "首版plan.png / p25局部 / 返工任务单"
+   ],
+   "blockers": [],
+   "title": "确定精度分配与 LOD"
+  },
+  {
+   "id": 18,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "LA-P02 F1唯一全景，红灯下蓝色车停在树前，行人沿街向右。相机与首版相同。",
+   "evidence": [
+    "原diagram、v2/walk、drive和test/view4"
+   ],
+   "blockers": [],
+   "title": "镜头拆解"
+  },
+  {
+   "id": 19,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "原分镜中心保持，车头到X500，人物X795，右侧灯杆在行人右后。",
+   "evidence": [
+    "原diagram、v2/walk、drive和test/view4"
+   ],
+   "blockers": [],
+   "title": "绘制静态分镜"
+  },
+  {
+   "id": 20,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "静态单张全长即F1，无动作切点，图板对应唯一时刻。",
+   "evidence": [
+    "原diagram、v2/walk、drive和test/view4"
+   ],
+   "blockers": [],
+   "title": "制作动态分镜 Animatic"
+  },
+  {
+   "id": 21,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "后脚着地、前脚跟触地，白衣行人看向前下方，手持手机，车停。",
+   "evidence": [
+    "原diagram、v2/walk、drive和test/view4"
+   ],
+   "blockers": [],
+   "title": "设计完整动作事件"
+  },
+  {
+   "id": 22,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "固定镜头，路面车在前，台阶与行人居中，后排塔楼分两侧，车头右向。",
+   "evidence": [
+    "原diagram、v2/walk、drive和test/view4"
+   ],
+   "blockers": [],
+   "title": "空间与剪辑连续性"
+  },
+  {
+   "id": 23,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "工作区独立建档baseline副本，脚本、日志与展示图保存在v2内；首版输出只读。",
+   "evidence": [
+    "v2/inspect.log、baseline.blend与首版校验值"
+   ],
+   "blockers": [],
+   "title": "建立工程结构"
+  },
+  {
+   "id": 24,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "重开软件确认Metric 1.0，机位高1.63，地坪标高与Y前Z上不变。",
+   "evidence": [
+    "v2/inspect.log、baseline.blend与首版校验值"
+   ],
+   "blockers": [],
+   "title": "单位、坐标与尺度设置"
+  },
+  {
+   "id": 25,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "源对象无非单位缩放或挂接，车轮新轴按车局部Y，轮胎直径.62米。",
+   "evidence": [
+    "v2/inspect.log、baseline.blend与首版校验值"
+   ],
+   "blockers": [],
+   "title": "对象原点与变换规范"
+  },
+  {
+   "id": 26,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "12集合，原7车辆和11行人等按组替换。0外部路径，原00代理集合为空。",
+   "evidence": [
+    "v2/inspect.log、baseline.blend与首版校验值"
+   ],
+   "blockers": [],
+   "title": "集合、命名与依赖"
+  },
+  {
+   "id": 27,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "2400×1596，保留最终首版Standard、γ.823、原白平衡及曝光，CPU，原图不进入场景。",
+   "evidence": [
+    "v2/inspect.log、baseline.blend与首版校验值"
+   ],
+   "blockers": [],
+   "title": "渲染与色彩基础设置"
+  },
+  {
+   "id": 28,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "保留路面与人行道，核阶梯5.5×2.88×1.305，顶高1.465和平台一致。",
+   "evidence": [
+    "v2/inspect.log、baseline.blend与首版校验值"
+   ],
+   "blockers": [],
+   "title": "基础地形与地面"
+  },
+  {
+   "id": 29,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "保留首版酒店与街道。另建4组远景体量，收窄楼缝。遮光试验发现影响主楼，左后楼退至Y416并取消补楼投影，三翼高度不变。",
+   "evidence": [
+    "bulk、bulk2、bulk2plan及侧视"
+   ],
+   "blockers": [],
+   "title": "一级体块搭建"
+  },
+  {
+   "id": 30,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "重排9棕榈、12个中景树组，右树冠起伏更接近原片。新远楼层距3.64，原酒店开间和檐口保留。",
+   "evidence": [
+    "grove与groveside、inspect.log、首版test/solid wire section open trans reverse"
+   ],
+   "blockers": [],
+   "title": "二级结构搭建"
+  },
+  {
+   "id": 31,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "复核未改动的7类开口相关构件与六视图，广场门架深2米、净宽5.31，人物和车辆不占入口。新增远楼为背景外壳。",
+   "evidence": [
+    "grove与groveside、inspect.log、首版test/solid wire section open trans reverse"
+   ],
+   "blockers": [],
+   "title": "真实开口、厚度与内部空间"
+  },
+  {
+   "id": 32,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "主车3.79×1.69×1.44m、后视镜总宽2.05、偏航−.55rad，行人分腿与手臂包络高1.68m。道路顶视及斜视无冲突。",
+   "evidence": [
+    "prooftop、proofroad、proofside"
+   ],
+   "blockers": [],
+   "title": "建立代理主体"
+  },
+  {
+   "id": 33,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "保留60mm、水平36mm、机高1.63、Y移轴.240833。实算6点单轴≤5.71px，红灯独立复验+1.18/−.11，侧向视角检查纵深。",
+   "evidence": [
+    "marks.log、proofside"
+   ],
+   "blockers": [],
+   "title": "校准参考相机"
+  },
+  {
+   "id": 34,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "高清代理版三栏及局部检查，车头转向后读得出正面，树冠覆盖、楼缝改善，入口保留。",
+   "evidence": [
+    "proof、foot、proof-compare、proofside、prooftop、marks.log、inspect.log"
+   ],
+   "blockers": [],
+   "title": "白模高清原图并排验收"
+  },
+  {
+   "id": 35,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "F1无路径和控制依赖，延用独立相机和无父级网格，静止姿势无约束翻转。",
+   "evidence": [
+    "proof、foot、proof-compare、proofside、prooftop、marks.log、inspect.log"
+   ],
+   "blockers": [],
+   "title": "搭建运动控制系统"
+  },
+  {
+   "id": 36,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "单帧代理止于街角，右向步幅约.54，车辆方向对齐主图。",
+   "evidence": [
+    "proof、foot、proof-compare、proofside、prooftop、marks.log、inspect.log"
+   ],
+   "blockers": [],
+   "title": "主体粗动作 Blocking"
+  },
+  {
+   "id": 37,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "保留固定相机，斜棕榈和路灯框出幕墙，无跟随。",
+   "evidence": [
+    "proof、foot、proof-compare、proofside、prooftop、marks.log、inspect.log"
+   ],
+   "blockers": [],
+   "title": "摄影机粗运镜"
+  },
+  {
+   "id": 38,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "四子帧位置与朝向一致、0动作，无速度曲线。",
+   "evidence": [
+    "proof、foot、proof-compare、proofside、prooftop、marks.log、inspect.log"
+   ],
+   "blockers": [],
+   "title": "路径、速度与加速度"
+  },
+  {
+   "id": 39,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "车身保守矩形距路缘≥.139米，镜位在前半部不接近路缘，行人至设备箱≥.242米。",
+   "evidence": [
+    "proof、foot、proof-compare、proofside、prooftop、marks.log、inspect.log"
+   ],
+   "blockers": [],
+   "title": "碰撞与安全净空"
+  },
+  {
+   "id": 40,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "行人在阶前，两车道均未穿越入口；镜头在街外，临时顶视核分离。",
+   "evidence": [
+    "proof、foot、proof-compare、proofside、prooftop、marks.log、inspect.log"
+   ],
+   "blockers": [],
+   "title": "穿越与出入口验收"
+  },
+  {
+   "id": 41,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "相机固定、上方向Z、无景深、近裁.1m，前景轮下缘按原图切边。",
+   "evidence": [
+    "proof、foot、proof-compare、proofside、prooftop、marks.log、inspect.log"
+   ],
+   "blockers": [],
+   "title": "摄影机镜头工程检查"
+  },
+  {
+   "id": 42,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "实际范围只有F1，无声无时间转场，完整白模、独立视角与脚轮距离复查通过。逐项检验记录字段。",
+   "evidence": [
+    "proof、foot、proof-compare、proofside、prooftop、marks.log、inspect.log"
+   ],
+   "blockers": [],
+   "title": "全片白模连续播放"
+  },
+  {
+   "id": 43,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "一辆近景掀背车、一位白背心行人、一株扇叶棕榈、中景树、单塔反射窗。查斜视、轮廓、端部曲面、细叶与反射。",
+   "evidence": [
+    "drive、walk、tower、frond"
+   ],
+   "blockers": [],
+   "title": "选择最困难的代表性样板"
+  },
+  {
+   "id": 44,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "斜视检查新车顶弧线和轮拱、迈步轮廓与扇冠包络，前后车轮分离，人物不再整段直筒。",
+   "evidence": [
+    "roughcar、roughman、roughtree，drive、walk"
+   ],
+   "blockers": [],
+   "title": "一级形体精修"
+  },
+  {
+   "id": 45,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "试色暴露树冠过齐，退回此项。扇叶根部与叶缘改为分层俯仰、重力下坠，49片主扇叶穿插较细的分裂叶。近看轮廓打散。",
+   "evidence": [
+    "materials、fan、fan2，原样板trim、sweep，build.py"
+   ],
+   "blockers": [],
+   "title": "二级结构精修"
+  },
+  {
+   "id": 46,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "复查叶柄附着和扇面折线，原车轮、鞋带、窗框未改变，保留外轮廓立体几何。",
+   "evidence": [
+    "materials、fan、fan2，原样板trim、sweep，build.py"
+   ],
+   "blockers": [],
+   "title": "三级细节制作"
+  },
+  {
+   "id": 47,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "树仅改顶点坐标及数量，平面双侧叶片，硬表面开关未变，复查sweep两侧条光。",
+   "evidence": [
+    "materials、fan、fan2，原样板trim、sweep，build.py"
+   ],
+   "blockers": [],
+   "title": "曲面和硬表面质量"
+  },
+  {
+   "id": 48,
+   "status": "通过",
+   "revision": "LA-P02",
+   "scope": "Pershing Square 定机位静帧 F1",
+   "result": "重验独立树冠、树干，非规则叶端清晰。车人样板不变，鞋底和轮心与接地面对应。",
+   "evidence": [
+    "materials、fan、fan2，原样板trim、sweep，build.py"
+   ],
+   "blockers": [],
+   "title": "不同对象专项建模验收"
+  }
+ ]
+}
