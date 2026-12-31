@@ -1,4 +1,4 @@
-# Blender 通用建模、动画与验收手册
+# Blender 通用建模、动画与验收手册 v3.0
 
 **[Agent 从这里开始](AGENTS.md)**　·　[按任务查 90 个节点](.agents/skills/blender-production-90/references/index.md)　·　[按问题查技术与案例](.agents/skills/blender-production-90/references/library.md)
 
@@ -16,6 +16,9 @@
 | 本机精度、远程 GPU、异常暂停与复验 | [执行规则](.agents/skills/blender-production-90/references/execution.md) |
 | Skill 的范围与使用方法 | [blender-production-90](.agents/skills/blender-production-90/SKILL.md) |
 | 核对证据、退回、失效与重验 | [验收规则](.agents/skills/blender-production-90/references/review.md) |
+| 整体不像、返工停滞、细节改善却全局退步 | [I01–I10 循环验收](.agents/skills/blender-production-90/references/iteration.md) |
+
+选 A 实景复建、B 参考还原或 C 原创设计。动画叠加 D。先固定基准和交付终点，再验整幅、分区、原像素、独立视角与适用的运动。锁定最大差异，按根因修改，原条件复查，最后回看整幅。关键缺陷未闭环就退回。证据不足停在待验证。只有前序全部通过才进入下一项。
 
 ## 2　制作节点
 
@@ -42,6 +45,8 @@
 
 GitHub 连接器可直接按行查文件，不需要本地安装。经授权的工具环境可用 [查询脚本](.agents/skills/blender-production-90/scripts/read_node.py) 组合查询、搜关键词或定位首个缺口。[连续性检查](.agents/skills/blender-production-90/scripts/check_gate.py) 只检查验收记录，不能证明画面质量。
 
+已知编号用 `read_node.py 34 I02 R04`，只读当前条款与两段选读。用 `G3` 查阶段汇总，用 `--mode C+D` 看模式，用 `--find 整体不像原图` 找方法。续作用 `--next --revision v003 --through 34` 从标准输入读快照。参数、格式与返回值见 [V07](.agents/skills/blender-production-90/references/review.md)。新一轮重新取 main，轮内可用 `--ref` 固定已核实的完整提交 SHA。
+
 ## 5　原始归档
 
 [Blender 通用知识库 1.0 原始 ZIP](archive/Blender通用知识库.zip) 包含 5 份 Markdown 和 1 份图文 HTML。只在需要原始资料或图例时打开。现行流程以本仓库的 90 项为准，归档内旧流程不参与放行。
@@ -58,4 +63,4 @@ GitHub 连接器可直接按行查文件，不需要本地安装。经授权的�
 
 - 保持入口路径和编号稳定。15 个阶段文件是操作与验收标准的原文，执行分工统一见 execution.md。知识库、案例和历史归档不能覆盖现行规则。
 - 调整条款后逐项核 01–90 唯一连续，每项含操作、证据、通过和退回。同步检查 AGENTS.md、index.md、library.md 及脚本的阶段边界和行号，尤其是 42、65、80 的文件末尾与 48 的专项清单。
-- 用模拟记录验证缺项、失效、退回和完整记录，再从实际提交回读链接与条款。维护测试不构成任何项目的通过证据。使用可选查询脚本时核对 main 仍指向同一提交。
+- 用模拟记录验证缺项、失效、退回、整幅退步、缺独立视角、设备回退、缺连播、到达终点和完整记录，再从实际提交回读链接与条款。维护测试不构成任何项目的通过证据。使用可选查询脚本时核对 main 仍指向同一提交。
