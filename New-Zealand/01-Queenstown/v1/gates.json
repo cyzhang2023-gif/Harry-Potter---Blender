@@ -1,0 +1,996 @@
+{
+ "revision": "NZ-Q1",
+ "dirty": [],
+ "records": [
+  {
+   "id": 1,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "用户选皇后镇单张同机位，Q1 属冬日蒸汽船码头街区。主视沿水道越过两边收束的栈桥，看左舷红黑烟囱、右排山墙和雪岭，定格停泊，无运动，首尾均 F1。独立侧视限验证，超框街区、动画及声音不交付。严格对照位置、层次与色调，次要游客、船上小件和云絮按视觉近似。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 2,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "规格表：2400×1594 方形像素，高清桌面 SDR，线性 Rec.709 工作，sRGB PNG 与可编辑 .blend、对比图、Markdown，静态单幅无声依据用户选项，F1–1 共 1 帧无预留，工程 24/1，折算 1/24 秒，不输出时间媒体。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 3,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "Q1 参照 2008 主图，原尺寸桌面及缩小 1280×850 检查，主廓锚点在缩图各轴 ±18px，山脊大势 ±28px，侧面同一收束和遮挡次序，先定观察范围至近栏约 4–8m。阴影冷，楼面米黄与暗绿、烟囱红黑、水面有倒影和细波，近栏与窗棂可辨；晴雪暖云分层，按天空/雪山/码头/水分区角色情况和亮度评差。定机位停泊，无运镜。非测绘级、不要求同一片云或水波对应。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 4,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "新作无旧版，已授权本地工程与静帧。实查 Blender 5.2.3 LTS，macOS arm64 M5 10核，Metal 8核可用，16GiB 共享，余35GiB，选 CPU / Cycles 保底，内建字体，程序材质，禁付费外发。CC0 主图仅量测和对照，CC BY-SA 侧图仅检查，资料均已到位；留分阶段缓存，回退白模。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 5,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "风险表：单图尺度漂移 → 34前锚点 ±18 和侧视，不合重估视平线与深度；码头栏杆交叠及船体碰撞 → 42前查平面剖面和侧视，净空正，失败改路径边界；窗后露空 → 48前透视样板有收口，不合加内衬；山体平板/湖面镜面 → 57及70前坡面、阴影、断续倒影分开看，失败改几何及法线；细栏锯齿 → 73原尺寸看不断裂，失败加实体宽度和采样；资源 → 79测峰值，超8GiB减分区细节。无人物动作、穿越和模拟任务。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 6,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "已打开 Wikimedia Commons Bernard Spragg Winter Queenstown 9544495324，2008-07-07，2400×1594，船约770像素宽，建筑约1040；Schwede66 Steamer Wharf Queenstown NZ，2011-09-29，4272×2848，反侧绿楼约650px，确认阶梯、窗格、山墙和桩，年份不同的招牌、游客、云和潮位不回填。详见两张原图及 crop0/1。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 7,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "版本组 A 冬季早晨，左船右岸，Boardwalk 标牌、深色右立面，B 日照角度不同、Waterfront 字样与靠泊位置不同，独立角度只查共通开间/桩和台阶；文字正读未镜像，边缘透视收缩与残余畸变按 A 画面为准，不用 B 代替。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 8,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "anchors.png 标注 P1–P8。去色后双桅、直筒与细长上层、三窗、逐级升高的山墙、两条栈道围出的水口及雪谷仍辨识。主图中船可见宽高约2.4，水口后端宽约150/1280。细节依次加红黑筒、白栏、斜梯、百叶与绳。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 9,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "单位 m。QueenstownNZ 与 Tohu Whenua 给 TSS Earnslaw 全长51.2。依两桅透视估船尾视深约22、船头约72，横差约10，斜长约51；具体位置与宽度有不确定性。独立用约1.0±0.15的临水栏高、2.0±0.3门高检查，主图远栏约28px，绿楼门约47px，f约889px，推出远栏约32±5、店面约38±6、层高约3.4±0.6。单图位置仅估计。",
+   "evidence": [
+    "https://tohuwhenua.nz/regions/otago/tss-earnslaw/ 及 Q1 主图"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 10,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "覆盖表：A查船后侧与烟囱、桥边、檐口、远峰；B只核船尾、桥下横梁、栈道转折、侧向三窗斜梯，保留红色阳台和三窗详部间距作复核。水面能照见下缘和桩故全建，室内仅用有深度的衬墙与窗，不开放漫游；屋后、船舱内部不可见，按闭合结构推断。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 11,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "A 船长与主图 EXIF、像素；B 两图持续可见的桩、开间和斜梯关系；C 单张主图定船位置、天气与招牌，年份冲突取 A 图；D 隐蔽面、纵深和水位推测仅限单视点。静态任务无入内、绕后和移动镜头，关键关系可从原照识别。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 12,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "室外湖湾。左侧系泊船与低栈桥，横桥接高桩步道和右岸商铺。两层木墙、坡屋顶、外挑阳台、外置斜梯，窗口有衬腔；水面通至桥下，右滩抬高，桥板由横梁传至圆桩。静止船体两层甲板承烟囱舱棚，护栏、桅索固定。见 anchors.png 与侧视。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 13,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "plan.png +Y 摄像，水槽远端宽5.39，左桥宽2.4，横桥深2，右面通行，平台延展到绿墙门槛。桩约3米间距。平面船长51.2，船尾(-10.1,22)；最窄处左岸外缘与船有隙，后续按船体断面复验。无穿越。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 14,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "Q1 剖面图（推定 m，纵轴 Z）\n10.0      远端坡脊      右铺前段脊按透视降至约9\n8.1       绿墙檐口      右铺檐高约7.8\n5.3       露台底板      梯起2.0 止5.3 水平约5.9\n3.45 摄像  3.0两边栏顶  入口约1.3×2.2，墙厚0.18\n2.0   ═左宽2.4════横桥════右侧至商铺宽约7\n1.52   梁底；直径约0.38桩，滩面局部从水线升至梁底以下\n0      水面，槽底敞开，梁下无通过任务\n对应 plan.png y32。甲板外沿与平台分开，静止无额外动作净空。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 15,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "plan 和 anchors 两图分层：一级 V形双栈道＋横桥、船、坡顶街面和山谷；二级 舱顶、烟囱、长桅、三窗、斜梯、层叠山墙和桩，去色图可辨；三级 栏杆、窗框、桅索、护圈、招牌；四级 木纹、水波、雪线和石砾。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 16,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "Blender Python 米制分区，开口用分段墙体＋内衬，首件选绿楼窗梯，船体采用多断面放样、索用曲线、桩栏和檐口用实体，山体拟合视向山脊再加有深度的高度场、积雪按坡面，湖面法线，天空程序云。按集合单独替换，侧拍查穿帮。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 17,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "固定主视 f约1667px。栈桥最近可见约7m每米238px，做实体栏缝与桩；右街约15–38m每米44–111px，真窗框楼梯遮挡；船22–72m每米23–76px，实轮廓与索具；山体约千米级，投影宽1400px，分岭面与微表面。无切换、拉焦，侧拍限楼桩和体量。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 18,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "镜头表 Q1 F1全景，沿水道看向横桥，左为船，右为街区，山谷在远层。无切换、出入、重叠或下一镜，起终位置相同，定格1张，侧视仅验收。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 19,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "静态单板 anchors.png 即唯一关键瞬间，观察由两侧下边朝向 P6/P7，船与房在两侧，雪谷在后，起中止同一事件，未设入场与离场。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 20,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "交付是静态 PNG，唯一有效状态 F1/00:00:00:00。已从全图看 anchors.png，唯一状态的前后层和动作结果均清晰，无编辑、音频、速度、相邻帧，不按1/24秒播放交付，静态停留查看。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 21,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "F1至F1 蒸汽船沿左桥外停泊，船头向深处，最大船宽横截面由水承托，定帧不进出，不发生通过、接触转换。后查船底与水面交线。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 22,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "仅 Q1 单视轴，plan 与 anchors 方向相符，左右关系和天空负形无反向，零切点无跨帧变动，侧视不剪入画面。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 23,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "work/nz 下 ref 原图与图板→build.py 按集合生成→versions/里按版本号固化 .blend→cache/日志试拍→audit/检查，交付只进 outputs/NZ*。单幅无绑定音频剪辑依赖，基线 anchors/plan 与两原图。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 24,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "cache/units.log 实测 Metric meters scale1，沿+Y 船长标尺51.20000076，误差<0.0001m；原点在相机下水面，X右Z上，不导入外模。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 25,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "cache/axis.log 静态件采用几何中心减偏置，代表件原点(.5,.5,0)，XYZ，0/90/180度试转行列式1，法线Z+，断言单位缩放无父约束，无活动铰链。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 26,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "01相机、02水岸、03山、04桥、05船、06绿楼、07街面、08道具、09灯、10白模。已实渲 cache/sw6 sw10，左右三角仅各一，代理正式互斥。参考在工程外，测试图形仅 switch 分支。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 27,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "Cycles scene linear Rec709，Standard/None EV0 gamma1 sRGB RGB8 PNG不透明，无额外合成。首次改 World.color 测63，改背景节点输入线性0.18后重渲回读117正确。非色彩用标量。cache/grey.png",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 28,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "plan.png 和 cache/ground2.log，y11/17/23/29/32 净槽13.32/11.05/8.79/6.52/5.39m。水平平台2，桩顶1.53，梁1.50–1.76，板底1.72/1.75，查出右梁顶差1cm已修。底层岸台支承临街商铺，横桥等高。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 29,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "cache/block、blockside、blockfront、blocktop、blocklateral 五视已看，Q1 近宽远窄水口与右阶梯、中烟囱位置成立，船长与槽关系俯视一致。首版白船尾与湖面明度接近，二级结构需明确近端，但平面与轮廓无冲突。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 30,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "b2、b2side 至 b3 主侧复拍。5 段坡顶宽4/4/6/6/7，绿楼8.4双层，4个挑台，16 根一侧栏柱，双桅与独立旗杆位于不同视深。修正桅杆连接甲板及绿楼屋脊跟随墙向。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 31,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "cache/solid wire section clear trans inside inside2 已看。绿楼左上窗净投影1.37×1.56m，墙沿Y厚.18，内深约7.62。遮挡灰窗内看黑，隐藏玻璃反看可见天空，透明与无玻璃外拍见同腔体。楼层封顶侧墙齐，入口固定玻璃闭合，非穿行。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 32,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "proxy top、lateral、主视。船51.199×7.04，底-1.6桅顶14.9与正式共用同尺寸，最窄横隙约0.227m；装卸车代理调整至左桥中线，宽1.53深1.9高1.42，极限仍在板内；楼梯、挑台和栏杆独立占位。静态不转弯。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 33,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "Q1 主视 (0,0,3.45)沿Y，传感器36横向、25等效、shift_y .1328125，1280图主点(640,595)，无畸变补偿，整幅无裁。P4原偏21.14，侧墙从3.60到3.99，修后12.76；P6/7用实际板底。保留三窗中心横差1.63/0.24/4.22，仅为同主图非独立测绘；cal2side 另机位与独立照复核。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 34,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "audit/white.png 已展示。白模主视2400×1594与上版校准图、主图同框，补看侧向、顶视、窗洞及屋檐原像素。P1–8 最大单轴12.76<18，层级与收束口成立，船侧净空0.227。右墙下部与左桥明暗待材质处理。",
+   "evidence": [
+    "versions/white.blend、audit/white.png、cache/white.log、cal2side、proxytop"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 35,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "stat.log，静态相机焦距25→38和移轴.133→.02逐个恢复，机位矩阵不变，零动作无继承，主体固定，侧拍仅检查。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 36,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "Q1 定格停泊，stat 无动作轨。白模顶、侧、主图对照船首向远、船底穿水面而甲板水平，重心在水线内投影，静态观察不包含刹停、驶入过程。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 37,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "唯一主机 F1 全程固定 25mm，+Y，3.45m，不跟随。最不利遮挡为近车对左船尾，实拍白模仍见烟囱与前后桅杆，桥头目标清晰，无机位变化。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 38,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "静态场景帧区间[1,1]，采样时间0。stat 检查无关键帧、无路径、无父级，定义位置与姿态恒定，无曲线过冲或帧间位移，不以单帧差分声称有动态速度实测。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 39,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "F1 完整船体对直边按Y每1mm取样，最小横距0.227 @28.033，正交投影>0.21m，尖端远离栈道，保留0.08以上。车代理角最小横隙0.11；镜头到水面3.45、栈道Y≥4，近裁0.1。顶侧对照无动态变化。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 40,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "Q1 无过门过桥事件，不出入口随拍。逐一查固定船在桥外、相机在桥前、门窗有厚度和背腔，桥下为水面非船行通路。无切点和尾端越界要求，未将遮挡当穿越。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 41,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "stat.log+白模 F1 唯一姿态，Clip .1–5000，25mm horizontal36，世界Z向上，零滚转、无DOF与约束，近栏画外裁切沿主图边缘，地标位于画面内，山体在裁面内。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 42,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "用户指定单幅无时域交付。已看全幅唯一画面、实景并排、第二角度与顶视，静态事件及遮挡、最近点和完整单帧构图通过。原有 P4 超差已关闭，前42项人工同字段核对。动画与声音不属于本交付，不主张连播。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 43,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "取绿楼三窗与左转角、楼梯和挂檐为首件，横跨遮挡、真开口和阳台连接。补最前栏与桩、船后舷断面、水山接口。机位主视原尺寸、独立侧视和截面。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 44,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "audit/hip.png 和 hip 正交组，绿楼转角坡脊内收0.52，P4由12.76到1.74，竖向1.98，窗位保留。船体多断面保持净空，柱圆截面与额外立杆分离。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 45,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "stairside与窗剖面，19级每级约0.179高，底2.02到顶5.43接挑台，斜撑入墙。三格窗竖框宽.13伸.08，玻璃退.105，窗台挑.185。转角收边与檐板有落点。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 46,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "hardware 高清实拍，临水杆座半径87mm、螺钉头13mm、扶杆约45mm，绿墙板距157mm、滴边17mm，双灯出挑420mm，梯栏15mm半径。掠侧投影与白模对照。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 47,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "无布尔、细分或镜像堆栈，放样和分面板保硬法线。条灯试扫前两轮过曝，改为55W后 cache/shineC0–2 已实看，横移主高光跟随灯，墙面无起伏、窗框不塌陷，栏索保持细直。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 48,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "unit.blend 已看主侧及前轮六向开口。窗高1.56/1.75、板厚.13、19阶顶接首挑台，船轴固定，支架无联动。山体由63562网格点、变化山脊与纵坡岩沟组成，底延入水下，前景松林疏密分布。原型与独立角度相符，形态用照片拟合，非测绘。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 49,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "unit→kit→kit2，已看主视与侧视。沿Y 36至9，连续两跨4+4，接6+6+7，实算27，累计偏差0。调整舱首和竖框母件起点时，船栏间距保持，桥栏正式替代代理，无双排。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 50,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "cache/geom 与 sealed 诊断，墙板及屋脊贴合处原有相同面，按成对面合并，重测单网格完全相同面与零面积为0。保留独立部件接触处同坐标端点，地形边界1282、两旗各4为有意开边。已结合线框与主侧查轮廓。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 51,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "只用静态建筑船和植被，唯一状态即最大姿态；无角色、蒙皮或变形缓存。船60段横截面、地貌521×122、栏杆7至12边，线框和斜视未见变形塌陷，无旧权重。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 52,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "静态程序材质按世界位置三维采样，无二维图集和UV岛依赖。实渲 checks 与 checksside，0.5米格在墙和水平面间连续、船柱不受物体缩放影响。特写实际几何环和柱在斜视保持圆截面。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 53,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "无位图贴图，直接像素采样世界米制噪声，按主视近部约238 px/m、绿楼44px/m，hardware全尺寸窗框约5.7px和栏座可分，远处小于像素的微纹只参与低对比粗糙度，防止高频闪点。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 54,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "同一渲染网格，无高低模间投射，使用实几何条板和鼻檐。hardware 与 shineC0–2 的接缝及高光对照无跨件投射或反凸，零烘焙依赖。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 55,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "neutral 主侧实渲，玻璃IOR1.48透射.46，船窗.15，金属.82，水 IOR1.333 透射.16 粗糙.094，漆面与木墙分离。冷窗、石质、雪岩、码头金属与哑光墙可辨。湖面反射偏整，下一项细化波幅、桩根与岸线。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 56,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "wear 与 neutral 水岸局部对照，0.38m桩下近水位变深，木纹顺长轴，墙板按0.157m间距，水面两级法线与石粒分开。水线污渍只影响木基及岸石。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 57,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "cache/msoft、mside、mview 同机位三种实打光。木饰面、雪岩、金属与水体反射分区稳定，掠射下玻璃反光仍可读。硬光雪顶发白需在最终光比控制，静态无跨帧坐标变化。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 58,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "装配后 cache/static2 核64对象，0绑定、动作、父级、约束、修改器。F1纯静态，船与车按停驻姿态实建，机位仅受自身变换控制。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 59,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "static2 全体零顶点组，静态物件无蒙皮形变需求。唯一姿态主侧、剖面和桅杆连接对照无姿态体积异常。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 60,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "audit/asset.png，正式替代后修正后桅延至甲板。asset.log 重跑，船长51.199，最小横距.227，锚点可接受，车轮接地，白模主侧一致。静态无穿越。P8是山体设计基准，另验山脊实际轮廓。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 61,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "asset 与 white 同帧主姿态船停靠、街面静止，靠泊朝向、重心及前后遮挡明确。F1即全部，不插运动。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 62,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "asset.log 正式替换后所有动作曲线数为0，F1定帧层次与白模相同。无待插值速度、弧线与节奏。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 63,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "四轮轴心2.28减半径.28得2.00与桥面相符，椅脚、桌脚底2.00，船体从−1.6到1.6跨水面；桥桩承梁。静止轮转与相对位移皆0。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 64,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "停靠状态索具固定在桅顶和甲板，两片旗呈下垂，主图对照未遮挡烟囱或楼窗，次级状态为静止，未加入程序摇摆。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 65,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "asset.blend 独立复开、重渲 cache/reopen.png F1–1，64对象零模拟修改器、动作及缓存依赖。湖面使用静态法线，不依赖动态流体或快门采样。逐项人工检查01–65，静态范围成立。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 66,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "主图左山雪亮、右侧米墙比下方暗栈道亮。左前上方冬日斜阳→右后下阴影，天空冷漫射→深蓝水面和窗反，漫射控制阴影比；小灯只给灯泡微亮，不设无依据轮廓灯。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 67,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "cache/direct、world、both、value 四幅同机位。斜光照明店面与雪坡，冷向环境支持船体和木栏，转灰后仍可见亮天、雪坡、屋脊与深色近景。试调增加低云覆盖，降低侧墙直射。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 68,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "初版水面倒影过度平滑。退回55–57调整高频波，patchB 同机位24样本栏桩反射显著恢复，重做三种材质试光、反侧与接触，静态结构与56原结论不变，watercheck/side 看桩、船、玻璃、亮部和栏杆。天空作为场景反射源，非贴屏。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 69,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "audit/watercheck.png 对照关闭/恢复远山低强度冷色补偿，阴影层次增加。保留原图冬日深焦与远岭，不加体积遮盖。无焦点变化。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 70,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "shutter 对比 watercheck，静态 F1 Cycles 开0.5与关闭运动模糊，解码灰度平均绝对差0、相位位移0，桅杆无重影。正式关闭运动模糊。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 71,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "独立进程重新打开 watercheck.blend，5.2.3 LTS Q1 64对象147436网格面34材质零库零文件图片，正式集合01–09可见，10关闭、无代理或动作，已实拍 cache/all。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 72,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "覆盖表 Q1×F1 唯一帧。最暗桥底、最亮左山雪、最近右栏、最细桅索、最密三窗楼梯、接触四轮和桥桩，all、watercheck、patchB与侧拍已查，零切点。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 73,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "audit/detail.png 562×418 原像素 2400×1594 Cycles32 自适应.032，窗框、灯、竖杆、玻璃、斜梯与檐均可区分；对照主图和上版与侧视。窗内陈设、旧漆、字体等不同，属于约定次要近似，未见采样断缝。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 74,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "用户只选静态，事件清单中动作与转场0。F1 对照开关快门无位移，细栏原生像素实拍无断开。无视频播放与声轨主张。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 75,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "watercheck 全幅复核主视，单帧全覆盖。船位、店面、山、天气、色彩与倒影共存。上一版湖面过糊，patchB 及新全幅确认反射分层，非原照自然细节完全重现。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 76,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "detail.blend 重开 CPU 2400×1594 32上限，6起.032，反弹4/漫2/光3/透3/体0，焦散开，间接钳8，OIDN，简化、运动模糊和持久数据关。沿用73已拍参数及74–75静态检查。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 77,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "audit/samples.png 6/16/32原生与32 OIDN同位置测试，栏杆和支架边界保留，小块亮度标准差15.61/10.69/9.39/7.98（含场景信号）。单幅无时域抹痕累积。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 78,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "单张直出仅Combined RGB，透明已在场景计算，无景深后合成或Z依赖。detail.png PIL与OpenCV解码重排通道后逐像素一致，8位三通道，实际对比图合成未改原图。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 79,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "audit/test79.txt M5 CPU局部562×418含构建降噪写出4.40秒，峰值RSS1.11GiB，图328KiB工程3.4MiB，余34GiB。1张粗估按面积72秒，预留到120秒并留重跑余量，监控8GiB上限。实际本机可承担，当前无需高性能GPU。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 80,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "measure.blend 新会话复开裁区正式参数渲染3.29s，解码 dry0001 与 measure 平均差0。静态 PNG 全链路可重复，无视频编码。人工逐项复核至80，用户已允许本机静帧写入与渲染，不调用服务器。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 81,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "release Q1 F1唯一首段，完整PNG解码成功，前置 dry0001 已验证复开可恢复。用时36.51秒 RSS3.25GiB，未超限制，独立输出版本。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 82,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "本机CPU 唯一帧落盘4.5MiB，运行时检查进程RSS，结束查 time -l 及图像。无黑图或缺纹理，进程结束；依赖无外链。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 83,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "Q1 F1 期望1实到1，2400×1594 RGB8。PNG校验及全像素解码，亮度均值142.92，黑像素1049集中于深影，粉色缺图0，无帧间重复风险。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 84,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "单层Cycles含世界背景和场景反射，非外部实景合成。直出RGB不透明。direct/world/全光与原图对照、逐像素抽查杆边与天际线，无抠像边界。对照板独立于母图。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 85,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "Blender Standard内置曲线调整深影和蓝红平衡，首版全图 RGB MAE35.61，调色后35.12；画面下1/4灰度均值55.8降到47.8接近原片47.0。直方图0.1%与99.9%分位1和252，未丢大片雪坡信息。上方云层较亮，保留差异。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 86,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "已确认交付物为单帧 Q1 PNG，F1唯一状态，无剪辑切换、字幕或声音，图像内没有额外音视频轨。标题文字只放比较板，未干扰母图。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 87,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "交付 NZ.png 已解码单张 RGB PNG 2400×1594 每通道8位，完整真彩无色度抽样。比较板另存2600×1764。无时间媒体。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 88,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "交付母图及板两份PNG分别用PIL/OpenCV完整解码核验，通道转序逐像素相同，图像格式、画幅和色彩一致，未混入参考底图、标尺或黑边。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 89,
+   "status": "通过",
+   "revision": "NZ-Q1",
+   "scope": "皇后镇 Steamer Wharf 主视静帧 F1，白模验证域含侧视",
+   "result": "Q1 静帧五项复核。全幅可读冬季码头；美术看原图并排建筑体量和层次成立，旧漆和窗内物件简化；姿态看船桥关系与接触；技术看梯、桅索、玻璃与倒影原像素无断裂；桌面尺寸再看近中远关系可辨。明确定位同机位对照实验，照片级细节和任意机位未获验证，未实测用户显示器。",
+   "evidence": [
+    "Q1 | 主图 SHA 5a07ae1c，独立照片 2bd726c0，当前聊天与本轮实测"
+   ],
+   "blockers": []
+  },
+  {
+   "id": 90,
+   "status": "通过",
+   "scope": "F1 静帧 NZ-Q1",
+   "revision": "NZ-Q1",
+   "result": "完整重开交付 NZ.blend，以默认相机重渲 F1 2400×1594，耗时34.78秒，与交付PNG解码逐通道不同值为0。64对象、34材质、无外部图片或库，内置字体。四项交付和限制已列，首版在 work/nz/versions 下可回退。",
+   "evidence": [
+    "主图，当前对照和试渲、实测记录"
+   ],
+   "blockers": []
+  }
+ ]
+}

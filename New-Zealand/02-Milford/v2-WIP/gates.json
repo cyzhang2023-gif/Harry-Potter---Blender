@@ -1,0 +1,940 @@
+{
+  "records": [
+    {
+      "id": 1,
+      "name": "目标",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "仅米特峰静帧，精修林、石、雪、水。",
+      "evidence": [
+        "原验与本次委托",
+        "用户选项与 Pseudopanax 主图 1"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 2,
+      "name": "规格",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "保留 3000×2000、F1 和可编辑工程。",
+      "evidence": [
+        "原验、两版画幅与授权",
+        "用户授权与主图尺寸"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 3,
+      "name": "确定视觉质量基准",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "沿用峰与倒峰每轴 9px、峡口 18px、水石 12px。另查四区原像素与完整构图，改善森林球状感、岸石覆盖、雪肩高光及远近水区分。",
+      "evidence": [
+        "原验、两站 audit/ref、old、other",
+        "主图1 与 1200×800 标记尺度"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 4,
+      "name": "制作资源与技术盘点",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "复用相机与已建 DEM 网格。可用空间约 30 GiB。",
+      "evidence": [
+        "原验、版本、磁盘与授权",
+        "实查版本、磁盘、图源和数据摘要"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 5,
+      "name": "建立风险清单",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "先做小区测试，森林过密或支撑异常回几何，局部不改善回材质。内存接近 8 GiB 停，高性能 GPU 需求先告知。",
+      "evidence": [
+        "原验、同机位风险复核",
+        "风险表，阈值见03"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 6,
+      "name": "建立高清参考库",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "两张 4896 宽原照，复看林冠、岸石、雪顶和倒影。",
+      "evidence": [
+        "原验、audit/prev、ref、other、base.blend",
+        "photo1、photo2，峰顶与近景裁区"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 7,
+      "name": "核对版本一致性",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "2018 同日晴冬，地形底图早于原照。",
+      "evidence": [
+        "原验、audit/prev、ref、other、base.blend",
+        "同日影像、不同焦段及页面坐标"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 8,
+      "name": "拆解识别特征",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "山谷负形、倒影和双水石保留。",
+      "evidence": [
+        "原验、audit/prev、ref、other、base.blend",
+        "标记图与灰度构图"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 9,
+      "name": "建立尺度锚点",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "保留 1692m 尺度参考、0.82m 机高与 4.05m 近石。",
+      "evidence": [
+        "原验、audit/prev、ref、other、base.blend",
+        "DOC Milford Landscape 第43页、GLO-30 瓦片和 EXIF"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 10,
+      "name": "建立多角度参考体系",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "独立长焦照核林坡前后，水下无实测。",
+      "evidence": [
+        "原验、audit/prev、ref、other、base.blend",
+        "两张原始照片及 Copernicus 地形"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 11,
+      "name": "确定参考可信度",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "按地形及原照定山，近岸形状为推断。",
+      "evidence": [
+        "原验、audit/prev、ref、other、base.blend",
+        "高程栅格、主参考与独立参考"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 12,
+      "name": "空间类型判断",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "开放峡湾，有近池与外海两区。",
+      "evidence": [
+        "原验、audit/prev、ref、other、base.blend",
+        "sil.png 与 A 水线"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 13,
+      "name": "绘制平面关系",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "复核山谷展开与潮池平面，保留前滩边界。",
+      "evidence": [
+        "原验、audit/prev、ref、other、base.blend",
+        "earth.py 平面图与图源坐标"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 14,
+      "name": "绘制立面及剖面关系",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "峰在约 6.77 km 外，近石跨水线，坡面不改标高。",
+      "evidence": [
+        "原验、audit/prev、ref、other、base.blend",
+        "section.png 高程剖面"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 15,
+      "name": "拆解主要体块",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "山、滩、水为主。枝叶和散石为次。",
+      "evidence": [
+        "原验、audit/prev、ref、other、base.blend",
+        "sil.png、plan.png"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 16,
+      "name": "确定建模技术路线",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "改用不规则成组冠团与分带砾石，世界坐标程序纹理。",
+      "evidence": [
+        "原验、audit/prev、ref、other、base.blend",
+        "地貌方案与近景原像素"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 17,
+      "name": "确定精度分配与 LOD",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "主峰约 0.47px/m，近石约 777px/m，前石和草保留实体。",
+      "evidence": [
+        "原验、audit/prev、ref、other、base.blend",
+        "镜头估算与尺度表"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 18,
+      "name": "镜头拆解",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "一镜定格，F1 包含前石到主峰。",
+      "evidence": [
+        "原验、audit/state.log、prev、old",
+        "镜头单 F1"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 19,
+      "name": "绘制静态分镜",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "原静态分镜保留倒峰。",
+      "evidence": [
+        "原验、audit/state.log、prev、old",
+        "标记静态分镜"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 20,
+      "name": "制作动态分镜 Animatic",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "F1 全幅可读，未约定动画，实查 1–1。",
+      "evidence": [
+        "原验、audit/state.log、prev、old",
+        "单板全幅观察"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 21,
+      "name": "设计完整动作事件",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "风弱水静，倒影由地形产生。",
+      "evidence": [
+        "原验、audit/state.log、prev、old",
+        "单帧事件和接触要求"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 22,
+      "name": "空间与剪辑连续性",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "单一机位，零切点，侧机仅作核查。",
+      "evidence": [
+        "原验、audit/state.log、prev、old",
+        "plan.png 与 sil.png"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 23,
+      "name": "建立工程结构",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "独立 v2 目录、工作工程、试拍、证据与交付分离。",
+      "evidence": [
+        "原验、audit/state.log、prev、old",
+        "已建本次工作目录，检查无同名工程"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 24,
+      "name": "单位、坐标与尺度设置",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "米制，原点在水面，Y 指向山谷。",
+      "evidence": [
+        "原验、audit/state.log、prev、old",
+        "metric 实测"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 25,
+      "name": "对象原点与变换规范",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "对象行列式为正，无父子继承耦合。",
+      "evidence": [
+        "原验、audit/state.log、prev、old",
+        "axis 试转"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 26,
+      "name": "集合、命名与依赖",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "重开 23 对象，切换集合后矩阵相同。",
+      "evidence": [
+        "原验、audit/state.log、prev、old",
+        "mode4/8 双图"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 27,
+      "name": "渲染与色彩基础设置",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "Standard、CPU、16 上限，基准不改。",
+      "evidence": [
+        "原验、audit/state.log、prev、old",
+        "grey.png 像素11,11"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 28,
+      "name": "基础地形与地面",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "保留 0 米接水面，浅滩最高 .178 m，原俯视和剖面有效。",
+      "evidence": [
+        "原验、audit/prev、bank.log 与 bankB",
+        "plan、section、地形采样实测"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 29,
+      "name": "一级体块搭建",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "原三视与新侧拍都保留林壁、主峰和峡口。",
+      "evidence": [
+        "原验、audit/state.log、prev、两站主侧白模 grey 与 bank",
+        "forms、ridge 主视及正交和侧拍"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 30,
+      "name": "二级结构搭建",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "草与浅水岩组边界未移。",
+      "evidence": [
+        "原验、audit/state.log、prev、两站主侧白模 grey 与 bank",
+        "shoreB 主视与岸边斜视，触底断言"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 31,
+      "name": "真实开口、厚度与内部空间",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "未改潮池断面与水下支撑，复核原隐水图与线框。",
+      "evidence": [
+        "原验、audit/state.log、prev、两站主侧白模 grey 与 bank",
+        "closed、below、topEdge、reverse、through、wire 六视"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 32,
+      "name": "建立代理主体",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "主石与草尺寸沿用已验包围体。",
+      "evidence": [
+        "原验、audit/state.log、prev、两站主侧白模 grey 与 bank",
+        "shoreB、reverse 与几何记录"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 33,
+      "name": "校准参考相机",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "相机 37.74mm、移轴 .01417 未动，同网格复核峰和隘口。",
+      "evidence": [
+        "原验、audit/state.log、prev、两站主侧白模 grey 与 bank",
+        "survey.py 投影与 camBB、photo2"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 34,
+      "name": "白模高清原图并排验收",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "3K 白模同机位及长焦复拍，峰谷和草滩前后清楚。哑光水专查岸线。",
+      "evidence": [
+        "原验、audit/white、prev、state.log 和侧拍",
+        "white 原像素、camB 侧视与三正交"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 35,
+      "name": "搭建运动控制系统",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "保留相机与物体控制关系。子帧矩阵相同。",
+      "evidence": [
+        "原验、audit/white、prev、state.log 和侧拍",
+        "locked 控制实测"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 36,
+      "name": "主体粗动作 Blocking",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "静水石位与滩线不移动。",
+      "evidence": [
+        "原验、audit/white、prev、state.log 和侧拍",
+        "白模与逆向隐水图"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 37,
+      "name": "摄影机粗运镜",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "无推拉或切点，侧机独立试拍。",
+      "evidence": [
+        "原验、audit/white、prev、state.log 和侧拍",
+        "white 主机位与锁定矩阵"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 38,
+      "name": "路径、速度与加速度",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "五次帧内求值，位置、姿态和顶点数恒定。",
+      "evidence": [
+        "原验、audit/white、prev、state.log 和侧拍",
+        "locked 4次矩阵测试"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 39,
+      "name": "碰撞与安全净空",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "近裁余量 .74m，岸石不触机位。",
+      "evidence": [
+        "原验、audit/white、prev、state.log 和侧拍",
+        "主侧及触底断言"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 40,
+      "name": "穿越与出入口验收",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "只观景无穿越，坡面未入镜头。",
+      "evidence": [
+        "原验、audit/white、prev、state.log 和侧拍",
+        "plan 与剖面图"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 41,
+      "name": "摄影机镜头工程检查",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "近远裁 .08–32000m，水平镜头无虚焦。",
+      "evidence": [
+        "原验、audit/white、prev、state.log 和侧拍",
+        "locked、white 与地形范围"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 42,
+      "name": "全片白模连续播放",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "主、侧、正交和唯一 F1 全幅已核，无邻帧和声轨，未发现影响构图的遮挡。",
+      "evidence": [
+        "原验、audit/white、prev、state.log 和侧拍",
+        "白模全览、侧拍、帧内静态断言与01–42记录"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 43,
+      "name": "选择最困难的代表性样板",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "左林 x145 y424、高反差浅滩、峰尖、池面为样板，前中后分区。",
+      "evidence": [
+        "audit/src、base、other"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 44,
+      "name": "一级形体精修",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "在高程 885 m 以上背离外轮廓处细化斜岩沟，天际线最大投影改变量 0px。",
+      "evidence": [
+        "ridge.log、ridge 与 ridgeB"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 45,
+      "name": "二级结构精修",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "原位样本 3036 主冠加 9108 分冠，在坡面错落交叠。",
+      "evidence": [
+        "unit 主侧与 mini 原像素"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 46,
+      "name": "三级细节制作",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "三级砾石样本 133/830/3020，横轴半径约 7–183 mm，压扁交叠，湿线保留空隙。",
+      "evidence": [
+        "stones 日志与原尺寸近照"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 47,
+      "name": "曲面和硬表面质量",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "三向掠光石表高光从右至左连续，混合粒径可辨。",
+      "evidence": [
+        "glint0–2"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 48,
+      "name": "不同对象专项建模验收",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "坡上冠团沿地形变化，近滩颗粒随高差与位置分配，斜向岩沟未改峰形，样板合格。",
+      "evidence": [
+        "原验、ridge、unit、mini、stones、glint",
+        "sprig.blend、sprigC 与三栏图"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 49,
+      "name": "样板通过后再模块化扩展",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "43600 主冠、116954 分冠，新增 39830 枚砾石，按地势与沉积带布置。同侧植被成片。",
+      "evidence": [
+        "geo.log、geo 与 geoB"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 50,
+      "name": "完整精模几何验收",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "5873303 面；新树冠、碎石闭合。滩、山、水平面及草带保留开放边。所有面有限且正面积。",
+      "evidence": [
+        "audit/valid.log、geoB"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 51,
+      "name": "重拓扑与变形拓扑",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "树冠与石为独立连通块，草叶沿既有生长段，姿态静态。",
+      "evidence": [
+        "audit/valid.log、geoB"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 52,
+      "name": "UV 展开",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "主侧棋盘与球形截面实查。三维米制，近岸约 .26m、远山约111m，无 UV 岛。",
+      "evidence": [
+        "mapping、mappingB、stones、mini、glint0–2"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 53,
+      "name": "贴图分辨率规划",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "原尺寸岩石裁片验证近岸每米约 260px，细粒用程序纹理。",
+      "evidence": [
+        "mapping、mappingB、stones、mini、glint0–2"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 54,
+      "name": "高低模烘焙",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "直接渲染细模，不烘焙。三向高光沿岩石连续。",
+      "evidence": [
+        "mapping、mappingB、stones、mini、glint0–2"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 55,
+      "name": "PBR 材质建立",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "林冠增加叶簇、斑驳阴影与冷色散射，坡雪按高程、法向和断裂混合。远水初版线过长，打散为短纹，近池保留反射。",
+      "evidence": [
+        "grove、peak、tide、water、paint、cabin、glazing"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 56,
+      "name": "材质尺度与使用痕迹",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "按离水高度与斑块决定干湿，浅滩转干范围约 5–14 cm，湿砾石沿水线出现窄亮边。",
+      "evidence": [
+        "两站 audit/wear 贴近实拍裁片"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 57,
+      "name": "中性灯光材质验收",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "主视、软白、掠光三张复验，林、裸岩、雪与水能区分，石面湿亮有边界。",
+      "evidence": [
+        "studio、soft、graze、wear"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 58,
+      "name": "骨架和机械绑定",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "集合开关复原，相机焦距与移轴试调不影响矩阵，无骨架与约束。",
+      "evidence": [
+        "原验、audit/steady.log、geoB、studio、steady",
+        "rig2 与 rig 记录差异为空"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 59,
+      "name": "蒙皮与极限姿态",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "复查无权重、形态键、臂架，静态极限为当前姿态，侧视无形变。",
+      "evidence": [
+        "原验、audit/steady.log、geoB、studio、steady",
+        "rig2、forestB/C"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 60,
+      "name": "正式资产替换代理",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "新林不遮峰、潮滩与前景主岩相对原代理不移。",
+      "evidence": [
+        "原验、audit/steady.log、geoB、studio、steady",
+        "white、iced、survey.py detail、rig2"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 61,
+      "name": "正式动画 Blocking",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "倒影与前景重量可辨，无运动段。",
+      "evidence": [
+        "原验、audit/steady.log、geoB、studio、steady",
+        "sil、white、iced"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 62,
+      "name": "动画曲线与节奏精修",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "子帧 0、.25、.5、.75、0 复位，无关键曲线，顶点数与矩阵恒定。",
+      "evidence": [
+        "原验、audit/steady.log、geoB、studio、steady",
+        "rig2 子帧断言"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 63,
+      "name": "接触与受力",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "39830 个新增石块按坡函数逐块核查，底部均贴入滩面，最浅约 .97mm。",
+      "evidence": [
+        "原验、audit/steady.log、geoB、studio、steady",
+        "rig2 逐石记录、wet、forestC"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 64,
+      "name": "次级运动",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "水纹与植被不随帧变化，主次运动均为零，无缓存。",
+      "evidence": [
+        "原验、audit/steady.log、geoB、studio、steady",
+        "rig2、iced"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 65,
+      "name": "物理模拟测试与烘焙",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "复开工程回读子帧再复拍 F1，24 fps，缓存依赖为零，正式资产与试光图一致。",
+      "evidence": [
+        "原验、audit/steady.log、geoB、studio、steady",
+        "anchor、anchorB0001、rig2"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 66,
+      "name": "确定灯光逻辑",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "太阳来自右上方，蓝天填暗部，补暖面光模拟近滩反弹，关灯后石和草恢复冷影。",
+      "evidence": [
+        "direct、ambient、light"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 67,
+      "name": "建立主光、辅光与空间层次",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "分层加光与黑白复核，P1–P99 为 23–233，草尖与岸边亮部保留。",
+      "evidence": [
+        "audit/L、direct、ambient、light"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 68,
+      "name": "阴影、接触与反射",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "右移 .18m，近水岩与倒影同步左移约108px，与 3145×.18/5.26 一致。",
+      "evidence": [
+        "reflect、reflectB 原尺寸"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 69,
+      "name": "大气、体积与景深",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "关空气透视后林坡与远峰完整，开启后远处蓝化。无景深。",
+      "evidence": [
+        "air 与 light"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 70,
+      "name": "摄影与运动模糊",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "半帧曝光模糊开关对照，像素全等，交付关闭。",
+      "evidence": [
+        "blur0、blur1"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 71,
+      "name": "完整场景装配",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "Blender 5.2.3 重新载入 28 对象、6 材质，外链为零，隐藏组无代理。",
+      "evidence": [
+        "pack.log、assembled、reflect、wear"
+      ],
+      "blockers": []
+    },
+    {
+      "id": 72,
+      "name": "逐镜代表帧检查",
+      "scope": "Milford-v2 F1",
+      "revision": "Milford-v2",
+      "status": "通过",
+      "result": "F1 覆盖首末、雪亮部、林暗部、近滩接水和倒影。",
+      "evidence": [
+        "pack.log、assembled、reflect、wear"
+      ],
+      "blockers": []
+    }
+  ],
+  "revision": "Milford-v2",
+  "dirty": [
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90
+  ]
+}
