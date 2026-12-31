@@ -1,6 +1,0 @@
-export TMPDIR="$PWD" BLENDER_USER_CONFIG="$PWD/config" BLENDER_USER_SCRIPTS="$PWD/scripts" BLENDER_USER_DATAFILES="$PWD/data" XDG_CACHE_HOME="$PWD/cache" PYTHONDONTWRITEBYTECODE=1; B="${BLENDER_BIN:-blender}"; 
-tag=$1; shift
-"$B" -b --factory-startup "$1" --python-exit-code 1 -P "$2" -- "${@:3}" >cache/$tag.log 2>&1
-status=$?
-if [ "$status" -ne 0 ];then head -30 cache/$tag.log;else grep -E '^QC |real .*user|maximum resident|Error:' cache/$tag.log;fi
-exit $status

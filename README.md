@@ -1,14 +1,19 @@
-# Blender 制作与验收
+# Blender 通用建模、动画与验收手册
 
 **[Agent 从这里开始](AGENTS.md)**　·　[按任务查 90 个节点](.agents/skills/blender-production-90/references/index.md)　·　[按问题查技术与案例](.agents/skills/blender-production-90/references/library.md)
 
-制作顺序由 90 个节点统一决定。第一次接手先找当前版本最早未通过的节点。已有编号时直接读对应条款，只有遇到具体问题才展开其他资料。
+**本机高精度建模，所有渲染一律使用经授权的远程 GPU。** 白模、预览和试渲同样适用。设备或授权不足就停在当前节点，不回退到 CPU。
+
+本库的 main 只维护通用手册、查询与验收工具、标杆方法和原始知识库。每个项目独立保存工程、素材、验收记录和渲染结果。任何项目都可用同一入口，不用克隆项目历史。
+
+首次接手先核当前工程版本和约定终点，从最早未通过的节点开始。Agent 每次先通过 GitHub 读取根目录 AGENTS.md，锁定手册提交，按编号取当前条款。需要专项知识再展开。其他工作区使用时需有私库读取权限，并在其全局指令中指向本库入口。
 
 ## 1　启动与放行
 
 | 想解决的问题 | 入口 |
 |---|---|
 | Agent 先读什么，如何少读 | [仓库指令与行号速查](AGENTS.md) |
+| 本机精度、远程 GPU、异常暂停与复验 | [执行规则](.agents/skills/blender-production-90/references/execution.md) |
 | Skill 的范围与使用方法 | [blender-production-90](.agents/skills/blender-production-90/SKILL.md) |
 | 核对证据、退回、失效与重验 | [验收规则](.agents/skills/blender-production-90/references/review.md) |
 
@@ -48,3 +53,9 @@ GitHub 连接器可直接按行查文件，不需要本地安装。经授权的�
 [01　爱丁堡老城三维重建](.agents/skills/blender-production-90/references/edinburgh/README.md) · [16 步复现工作流](.agents/skills/blender-production-90/references/edinburgh/README.md#复现工作流) · [五点定机位](.agents/skills/blender-production-90/references/edinburgh/01.md) · [14 镜拆解](.agents/skills/blender-production-90/references/edinburgh/05.md) · [53 组试片复盘](.agents/skills/blender-production-90/references/edinburgh/07.md)
 
 从一张桥头照片，到一座可反向观察的街区。先选你要解决的问题，按行查相机、坡度、建筑、风化、运动或交付。
+
+## 7　维护与自检
+
+- 保持入口路径和编号稳定。15 个阶段文件是操作与验收标准的原文，执行分工统一见 execution.md。知识库、案例和历史归档不能覆盖现行规则。
+- 调整条款后逐项核 01–90 唯一连续，每项含操作、证据、通过和退回。同步检查 AGENTS.md、index.md、library.md 及脚本的阶段边界和行号，尤其是 42、65、80 的文件末尾与 48 的专项清单。
+- 用模拟记录验证缺项、失效、退回和完整记录，再从实际提交回读链接与条款。维护测试不构成任何项目的通过证据。使用可选查询脚本时核对 main 仍指向同一提交。
